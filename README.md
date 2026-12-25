@@ -1,2 +1,4 @@
 # fongmi-dl-rules
-Public hot-update rules for pan719/Quark parser (no secrets, no tokens)
+
+Public, non-sensitive rule JSON for the private fongmi-dl pan719/Quark parser.
+Contains no cookies, no login tokens, no GitHub tokens.

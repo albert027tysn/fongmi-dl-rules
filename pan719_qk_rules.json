@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "baseUrl": "https://pan719.com",
+  "ghostApiKey": "fc2a9020d917df7337ceeeb261",
+  "pageLimit": 15,
+  "maxShareCandidates": 4,
+  "categories": [
+    {
+      "id": "guo-chan-ju",
+      "name": "国产剧"
+    },
+    {
+      "id": "dong-man",
+      "name": "动漫"
+    },
+    {
+      "id": "mei-ju-han-ju",
+      "name": "美剧韩剧"
+    },
+    {
+      "id": "dian-ying",
+      "name": "电影"
+    },
+    {
+      "id": "zong-yi",
+      "name": "综艺"
+    },
+    {
+      "id": "yin-le",
+      "name": "音乐"
+    }
+  ],
+  "skipDirPattern": "(?i)(字幕|海报|封面|壁纸|说明|图片|原声|音乐纯享)",
+  "contextBadWords": [
+    "电子书",
+    "小说资源",
+    "epub",
+    "mobi",
+    "PDF合集"
+  ],
+  "playAutoBitrateThresholdMbps": 16
+}
