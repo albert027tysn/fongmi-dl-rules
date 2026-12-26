@@ -1,9 +1,9 @@
 {
-  "version": 1,
+  "version": 2,
   "baseUrl": "https://pan719.com",
   "ghostApiKey": "fc2a9020d917df7337ceeeb261",
   "pageLimit": 15,
-  "maxShareCandidates": 4,
+  "maxShareCandidates": 6,
   "categories": [
     {
       "id": "guo-chan-ju",
